@@ -1,0 +1,26 @@
+{
+  "_help": "Settings for the 'Latest projects' section. New public repos show up by themselves. 'cards' is how many get a card; older ones move to the 'More projects' list. Add a repo name to 'hide' to keep it off the profile. 'edit' is optional and replaces the name, description or picture.",
+  "cards": 4,
+  "hide": [
+    "Web-Generate-Link-Whatsapp-Wedding",
+    "wedding-arief-update",
+    "wedding_arief",
+    "Template-Wedding-V2",
+    "Portfolio-3D",
+    "Parallax-Awards-Gaming-Website",
+    "Managemen-Asset",
+    "Managemen-Karyawan",
+    "crud_manajemen_buku",
+    "Satpas_Psikologi",
+    "Calculator-Age",
+    "Calculator",
+    "Portfolio-V1",
+    "E-Commerce-V1"
+  ],
+  "edit": {
+    "ahmad-maulana-cv": { "name": "3D CV", "description": "My CV as an interactive 3D desk" },
+    "jsonblob": { "name": "JSON Viewer", "description": "JSON editor with code and tree side by side", "image": "images/shots/jsonblob.jpg" },
+    "e-commerce": { "name": "ElectroStore", "description": "Storefront for electrical components", "image": "images/shots/e-commerce.jpg" },
+    "warehouse-system": { "name": "Warehouse System", "description": "Warehouse assets, barcodes and user roles", "image": "images/shots/warehouse-system.jpg" }
+  }
+}
