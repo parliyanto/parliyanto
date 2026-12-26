@@ -7,7 +7,7 @@ import path from 'node:path';
 
 const USER = process.env.GITHUB_REPOSITORY_OWNER || 'parliyanto';
 const DIR = 'images/latest', STATE = `${DIR}/state.json`;
-const DESIGN = 1; // raise this after changing the card design, so every card is drawn again
+const DESIGN = 2; // raise this after changing the card design, so every card is drawn again
 const COLORS = ['#ffd02f', '#5b8cff', '#c8f04b', '#ff6a4d', '#b79cff', '#1bb56b'];
 
 const conf = JSON.parse(fs.readFileSync('projects.json', 'utf8'));
