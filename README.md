@@ -26,7 +26,7 @@ Live demos: [3D CV](https://ahmad-maulana-cv.vercel.app) · [JSON Viewer](https:
 <a href="https://github.com/parliyanto/bom-selector-vercel"><img src="./images/bom-selector.png" alt="BOM Selector: Zoho widget for bill of materials" width="49%"></a>
 </p>
 
-Live demos: [Cash Tracker](https://management-cash-money.vercel.app/) · [Konveksi](https://landing-page-konveksi-website.vercel.app/)
+Live demos: [AssetFlow](https://assetflow-parli.vercel.app) · [Cash Tracker](https://management-cash-money.vercel.app/) · [Konveksi](https://landing-page-konveksi-website.vercel.app/)
 
 <h3><img src="./images/title-more-projects.png" alt="More projects" height="48"></h3>
 
