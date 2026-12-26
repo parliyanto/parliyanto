@@ -1,4 +1,4 @@
-<img src="./header.svg" alt="Parli Levi. Fullstack developer. Web apps, dashboards and CRM." width="100%">
+<img src="./header.svg" alt="Parli Levi. Fullstack developer. Web, apps, dashboards and CRM Developer." width="100%">
 
 Hi, I'm Parli. I build web apps that replace manual work: asset tracking, personal finance, and small widgets that make Zoho easier to use. I also design and build business websites and digital invitations.
 
