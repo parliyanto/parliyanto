@@ -1,4 +1,9 @@
 {
+  "parlison": {
+    "color": "#c8f04b",
+    "key": "[2,\"Parlison\",\"Editor JSON online: simpan, bagikan lewat link, REST API, dan SQL\",\"JavaScript\",\"https://parlison-pi.vercel.app\",\"\",\"30 Dec 2026\"]",
+    "live": true
+  },
   "crm-saas": {
     "color": "#ff6a4d",
     "key": "[2,\"Crm saas\",\"CRM berbahasa Indonesia untuk banyak perusahaan (Laravel + Filament)\",\"PHP\",\"\",\"\",\"30 Dec 2026\"]",
@@ -12,11 +17,6 @@
   "jsonblob": {
     "color": "#5b8cff",
     "key": "[2,\"JSON Viewer\",\"JSON editor with code and tree side by side\",\"JavaScript\",\"https://jsonblob.vercel.app\",\"images/shots/jsonblob.jpg\",\"11 Nov 2025\"]",
-    "live": true
-  },
-  "e-commerce": {
-    "color": "#c8f04b",
-    "key": "[2,\"ElectroStore\",\"Storefront for electrical components\",\"Vue\",\"https://e-commerce-nine-sigma-41.vercel.app\",\"images/shots/e-commerce.jpg\",\"28 Sep 2025\"]",
     "live": true
   }
 }
