@@ -6,10 +6,10 @@ Hi, I'm Parli. I build web apps that replace manual work: asset tracking, person
 
 <!-- latest:start -->
 <p>
+<a href="https://github.com/parliyanto/crm-saas"><img src="./images/latest/crm-saas.png" alt="Crm saas: CRM berbahasa Indonesia untuk banyak perusahaan (Laravel + Filament)" width="49%"></a>
 <a href="https://github.com/parliyanto/ahmad-maulana-cv"><img src="./images/latest/ahmad-maulana-cv.png" alt="3D CV: My CV as an interactive 3D desk" width="49%"></a>
 <a href="https://github.com/parliyanto/jsonblob"><img src="./images/latest/jsonblob.png" alt="JSON Viewer: JSON editor with code and tree side by side" width="49%"></a>
 <a href="https://github.com/parliyanto/e-commerce"><img src="./images/latest/e-commerce.png" alt="ElectroStore: Storefront for electrical components" width="49%"></a>
-<a href="https://github.com/parliyanto/warehouse-system"><img src="./images/latest/warehouse-system.png" alt="Warehouse System: Warehouse assets, barcodes and user roles" width="49%"></a>
 </p>
 
 Live demos: [3D CV](https://ahmad-maulana-cv.vercel.app) · [JSON Viewer](https://jsonblob.vercel.app) · [ElectroStore](https://e-commerce-nine-sigma-41.vercel.app)
@@ -31,6 +31,7 @@ Live demos: [AssetFlow](https://assetflow-parli.vercel.app) · [Cash Tracker](ht
 <h3><img src="./images/title-more-projects.png" alt="More projects" height="48"></h3>
 
 <!-- latest-list:start -->
+- **[Warehouse System](https://github.com/parliyanto/warehouse-system)**: Warehouse assets, barcodes and user roles
 <!-- latest-list:end -->
 - **[Kode Kain Selector](https://github.com/parliyanto/kode-kain-popup)**: Zoho widget for finding and picking a fabric code
 - **[Adam & Tassya](https://github.com/parliyanto/wedding-adam)** · [demo](https://wedding-adam-chi.vercel.app/): digital wedding invitation
