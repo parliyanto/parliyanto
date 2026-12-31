@@ -6,13 +6,13 @@ Hi, I'm Parli. I build web apps that replace manual work: asset tracking, person
 
 <!-- latest:start -->
 <p>
+<a href="https://github.com/parliyanto/sua"><img src="./images/latest/sua.png" alt="Sua: Rapat video lewat browser: Rust, TypeScript, dan LiveKit di Vercel" width="49%"></a>
 <a href="https://github.com/parliyanto/parlison"><img src="./images/latest/parlison.png" alt="Parlison: Editor JSON online: simpan, bagikan lewat link, REST API, dan SQL" width="49%"></a>
 <a href="https://github.com/parliyanto/crm-saas"><img src="./images/latest/crm-saas.png" alt="Crm saas: CRM berbahasa Indonesia untuk banyak perusahaan (Laravel + Filament)" width="49%"></a>
 <a href="https://github.com/parliyanto/ahmad-maulana-cv"><img src="./images/latest/ahmad-maulana-cv.png" alt="3D CV: My CV as an interactive 3D desk" width="49%"></a>
-<a href="https://github.com/parliyanto/jsonblob"><img src="./images/latest/jsonblob.png" alt="JSON Viewer: JSON editor with code and tree side by side" width="49%"></a>
 </p>
 
-Live demos: [Parlison](https://parlison-pi.vercel.app) · [3D CV](https://ahmad-maulana-cv.vercel.app) · [JSON Viewer](https://jsonblob.vercel.app)
+Live demos: [Sua](https://sua-meet.vercel.app) · [Parlison](https://parlison-pi.vercel.app) · [3D CV](https://ahmad-maulana-cv.vercel.app)
 <!-- latest:end -->
 
 <h3><img src="./images/title-selected-work.png" alt="Selected work" height="48"></h3>
@@ -31,6 +31,7 @@ Live demos: [AssetFlow](https://assetflow-parli.vercel.app) · [Cash Tracker](ht
 <h3><img src="./images/title-more-projects.png" alt="More projects" height="48"></h3>
 
 <!-- latest-list:start -->
+- **[JSON Viewer](https://github.com/parliyanto/jsonblob)** · [demo](https://jsonblob.vercel.app): JSON editor with code and tree side by side
 - **[ElectroStore](https://github.com/parliyanto/e-commerce)** · [demo](https://e-commerce-nine-sigma-41.vercel.app): Storefront for electrical components
 - **[Warehouse System](https://github.com/parliyanto/warehouse-system)**: Warehouse assets, barcodes and user roles
 <!-- latest-list:end -->
