@@ -1,6 +1,6 @@
 {
   "_help": "Settings for the 'Latest projects' section. New public repos show up by themselves. 'cards' is how many get a card; older ones move to the 'More projects' list. Add a repo name to 'hide' to keep it off the profile. 'edit' is optional and replaces the name, description or picture.",
-  "cards": 4,
+  "cards": 6,
   "hide": [
     "Web-Generate-Link-Whatsapp-Wedding",
     "wedding-arief-update",
